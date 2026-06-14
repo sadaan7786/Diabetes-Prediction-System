@@ -1,0 +1,182 @@
+<!-- templates/index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI BioHealth</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <div>
+        <h2 class="logo">BioHealth AI</h2>
+
+        <nav>
+
+            <a href="/">Home</a>
+            <a href="/dashboard">Dashboard</a>
+            <a href="/about">About</a>
+
+        </nav>
+    </div>
+
+</div>
+
+<div class="main">
+
+    <div class="hero">
+
+        <h1>Diabetes Risk Prediction Platform</h1>
+
+        <p>
+            AI-powered healthcare analysis using patient clinical metrics
+        </p>
+
+    </div>
+
+    <div class="card">
+
+        <form action="/predict" method="POST">
+
+            <div class="grid">
+
+                <div class="input-group">
+
+                    <label>Age</label>
+
+                    <input type="range"
+                           min="1"
+                           max="100"
+                           value="25"
+                           name="age"
+                           oninput="ageValue.innerText=this.value">
+
+                    <span id="ageValue">25</span>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Gender</label>
+
+                    <select name="gender">
+
+                        <option value="0">Female</option>
+                        <option value="1">Male</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>BMI</label>
+
+                    <input type="number"
+                           step="0.1"
+                           name="bmi"
+                           required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Waist Size</label>
+
+                    <input type="range"
+                           min="20"
+                           max="60"
+                           value="30"
+                           name="waist"
+                           oninput="waistValue.innerText=this.value">
+
+                    <span id="waistValue">30</span>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Systolic BP</label>
+
+                    <input type="number"
+                           name="sys_bp"
+                           required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Diastolic BP</label>
+
+                    <input type="number"
+                           name="dia_bp"
+                           required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Glucose</label>
+
+                    <input type="number"
+                           name="glucose"
+                           required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>HbA1c</label>
+
+                    <input type="number"
+                           step="0.1"
+                           name="hba1c"
+                           required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Cholesterol</label>
+
+                    <input type="number"
+                           name="cholesterol"
+                           required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Triglycerides</label>
+
+                    <input type="number"
+                           name="triglycerides"
+                           required>
+
+                </div>
+
+            </div>
+
+            <button type="submit">
+                Analyze Patient
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

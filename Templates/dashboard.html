@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <div>
+        <h2 class="logo">BioHealth AI</h2>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/dashboard">Dashboard</a>
+            <a href="/about">About</a>
+        </nav>
+    </div>
+
+</div>
+
+<div class="main">
+
+    <div class="hero">
+        <h1>Healthcare Dashboard</h1>
+        <p>Machine learning system overview</p>
+    </div>
+
+    <div class="dashboard-grid">
+
+        <div class="dashboard-card">
+            <div class="card-icon">🧠</div>
+            <h2>Model Architecture</h2>
+            <p>Random Forest Classifier trained on healthcare records.</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="card-icon">📊</div>
+            <h2>Prediction Categories</h2>
+            <p>Non-Diabetic, Pre-Diabetic, and Diabetic classification.</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="card-icon">🩺</div>
+            <h2>Clinical Inputs</h2>
+            <p>10 patient health parameters used for analysis.</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="card-icon">🗂️</div>
+            <h2>Dataset Source</h2>
+            <p>NHANES healthcare and laboratory dataset.</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="card-icon">⚙️</div>
+            <h2>Preprocessing Pipeline</h2>
+            <p>Feature scaling and balanced class distribution.</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="card-icon">⚡</div>
+            <h2>Prediction Engine</h2>
+            <p>Real-time diabetes risk prediction system.</p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

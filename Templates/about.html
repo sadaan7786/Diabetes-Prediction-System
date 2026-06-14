@@ -1,0 +1,66 @@
+<!-- templates/about.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <div>
+        <h2 class="logo">BioHealth AI</h2>
+
+        <nav>
+
+            <a href="/">Home</a>
+            <a href="/dashboard">Dashboard</a>
+            <a href="/about">About</a>
+
+        </nav>
+    </div>
+
+</div>
+
+<div class="main">
+
+    <div class="card">
+
+        <h1>About This Platform</h1>
+
+        <p class="about-text">
+
+            This platform uses machine learning techniques to
+            estimate diabetes risk using clinical patient data
+            such as glucose levels, BMI, blood pressure,
+            cholesterol, and HbA1c values.
+
+        </p>
+
+        <ul class="feature-list">
+
+            <li>Machine Learning Prediction</li>
+            <li>Healthcare Risk Classification</li>
+            <li>Clinical Feature Analysis</li>
+            <li>Responsive Dashboard Interface</li>
+            <li>Modern Multi-Screen Design</li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+</body>
+</html>
